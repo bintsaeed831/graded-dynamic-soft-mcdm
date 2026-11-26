@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Graded dynamic soft sets for multi-criteria ranking under temporal uncertainty: evolution rules and computable stability certificates (code and reference results)"
 type: software
+doi: 10.5281/zenodo.24564513
 authors:
   - family-names: Saeed
     given-names: Muhammad
