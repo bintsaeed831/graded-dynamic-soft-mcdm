@@ -1,0 +1,6 @@
+# Versions used for the reference run are in reference_results/environment_versions.json.
+# Google Colab already provides all of these.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.7

@@ -1,0 +1,14 @@
+# Outputs of a fresh run (compare them with reference_results/)
+results_D/
+results_D.zip
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

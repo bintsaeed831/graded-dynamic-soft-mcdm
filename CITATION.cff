@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Graded dynamic soft sets for multi-criteria ranking under temporal uncertainty: evolution rules and computable stability certificates (code and reference results)"
+type: software
+authors:
+  - family-names: Saeed
+    given-names: Muhammad
+    affiliation: "Department of Mathematics, University of Management and Technology, Lahore, Pakistan"
+    orcid: "https://orcid.org/0000-0002-7284-6908"
+  - family-names: Thiombiano
+    given-names: Dramane
+    affiliation: "Department of Business Administration, National Yunlin University of Science and Technology, Douliu, Taiwan"
+    orcid: "https://orcid.org/0009-0001-7835-9094"
+  - family-names: Shaheen
+    given-names: Imrozia
+    affiliation: "Department of Mathematics, University of Management and Technology, Lahore, Pakistan"
+    orcid: "https://orcid.org/0009-0004-1988-2979"
+  - family-names: Saeed
+    given-names: Sidra
+    affiliation: "Department of Artificial Intelligence, University of Management and Technology, Lahore, Pakistan"
+    orcid: "https://orcid.org/0009-0004-0698-7982"
+  - family-names: Khan
+    given-names: Zeeshan Aslam
+    affiliation: "International Graduate School of Artificial Intelligence, National Yunlin University of Science and Technology, Douliu, Taiwan"
+    orcid: "https://orcid.org/0000-0003-3902-5814"
+    email: zeeshank@yuntech.edu.tw
+repository-code: "https://github.com/bintsaeed831/graded-dynamic-soft-mcdm"
+license: Apache-2.0
+keywords:
+  - dynamic soft sets
+  - fuzzy soft sets
+  - multi-criteria decision-making
+  - robust ranking
+  - stability certificates
+  - temporal uncertainty

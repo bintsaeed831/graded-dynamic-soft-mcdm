@@ -1,0 +1,47 @@
+{
+  "N_SEEDS": 50,
+  "N_ALT": 20,
+  "M_CRIT": 8,
+  "K": 10,
+  "TAU": 0.35,
+  "TAU_F": 0.5,
+  "OBS_NOISE": 0.15,
+  "REMEASURE_SD": 0.1,
+  "SIGMA_PERTURB_SD": 0.05,
+  "N_PERTURB": 20,
+  "RHO": 0.9,
+  "H_CRISP": 0.0,
+  "H_GRADED": 0.5,
+  "MTTE_GAMMA": 1.5,
+  "MTTE_KAPPA": 6.0,
+  "ALPHA": 0.01,
+  "RHO_GRID": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "H_GRID": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "ROBUST": {
+    "OBS_NOISE": [
+      0.05,
+      0.15,
+      0.3
+    ],
+    "REMEASURE_SD": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "noise_criteria": [
+      3
+    ]
+  }
+}
