@@ -1,6 +1,6 @@
 # Graded dynamic soft sets for multi-criteria ranking under temporal uncertainty: evolution rules and computable stability certificates
 
-Code, analysis plan and reference results for the paper of the same title by Muhammad Saeed, Dramane Thiombiano, Imrozia Shaheen, Sidra Saeed and Zeeshan Aslam Khan (submitted to *Annals of Operations Research*).
+Code, analysis plan and reference results for the paper of the same title by Muhammad Saeed, Dramane Thiombiano, Imrozia Shaheen, Sidra Saeed and Zeeshan Aslam Khan.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bintsaeed831/graded-dynamic-soft-mcdm/blob/main/notebooks/DSS_graded_preregistered.ipynb)
 
